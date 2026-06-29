@@ -296,6 +296,14 @@ a { color: inherit; text-decoration: none; }
 }
 .cmtk-card:last-child { border-right: 0; }
 .cmtk-card:hover { border-color: #1D1D20; }
+.cmtk-card-img {
+  display: block;
+  width: calc(100% + 64px);
+  margin: -36px -32px 28px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--bg-input);
+}
 .cmtk-card-icon {
   display: inline-flex;
   align-items: center;
@@ -612,6 +620,11 @@ a { color: inherit; text-decoration: none; }
 /* The .cmtk-lab-media wrapper previously held two stacked imgs; the
    carousel now takes its place directly. Reset any inherited grid. */
 .cmtk-lab .cmtk-carousel { height: 100%; }
+
+.cmtk-carousel-hero {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: #2a2a2e;
+}
 
 /* =====================================================================
    Responsive
